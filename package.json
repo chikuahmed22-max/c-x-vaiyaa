@@ -1,0 +1,16 @@
+
+{
+  "name": "cx-vaiyaa-md-bot",
+  "version": "1.0.0",
+  "description": "C.X Vaiyaa Public WhatsApp MD Pairing Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "telegraf": "latest",
+    "dotenv": "latest",
+    "pino": "latest"
+  }
+}
